@@ -1,13 +1,26 @@
-from datetime import datetime, timezone
+import functools
+import importlib.metadata
+from datetime import UTC, datetime
+
+PACKAGE_NAME = "document-intelligence-ai"
+VERSION_FALLBACK = "0.0.0+unknown"
+
+
+@functools.cache
+def get_version() -> str:
+    """Return the installed package version (single source: pyproject.toml)."""
+    try:
+        return importlib.metadata.version(PACKAGE_NAME)
+    except importlib.metadata.PackageNotFoundError:
+        return VERSION_FALLBACK
 
 
 def get_service_info() -> dict[str, str]:
-
     return {
         "service": "Document Intelligence",
-        "version": "0.1.0",
+        "version": get_version(),
         "status": "running",
-        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "timestamp": datetime.now(UTC).isoformat(),
     }
 
 

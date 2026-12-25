@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Lint
+        run: uv run ruff check
+
+      - name: Format check
+        run: uv run ruff format --check
+
+      - name: Type check
+        run: uv run pyright
+
+      - name: Tests
+        run: uv run pytest -q
+
+      - name: Build
+        run: uv build
+
+      - name: Fail if any PDF is packaged
+        run: |
+          set -euo pipefail
+          found=0
+          for whl in dist/*.whl; do
+            if unzip -Z1 "$whl" | grep -qi '\.pdf$'; then echo "PDF found in $whl"; found=1; fi
+          done
+          for sdist in dist/*.tar.gz; do
+            if tar -tzf "$sdist" | grep -qi '\.pdf$'; then echo "PDF found in $sdist"; found=1; fi
+          done
+          exit "$found"

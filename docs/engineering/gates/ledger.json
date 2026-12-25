@@ -1,0 +1,262 @@
+{
+  "version": 1,
+  "approvals": {
+    "G1": {
+      "gate": "G1",
+      "approved_by": "Your Name",
+      "approved_at": "2026-12-25T15:56:08.940638+00:00",
+      "note": "",
+      "evidence": [],
+      "files": {
+        "docs/requirements/README.md": "6937cb174282b6a96a9746ab5c6ee4d2daadd7735017f96d65c6b5c8ef1b6a9c",
+        "docs/requirements/functional/FR-001-console-entry.md": "9817d957d2142b65138efcb93c4332e2166c500d7ec4ae2d44831ae6b32dcc52",
+        "docs/requirements/functional/FR-002-service-info.md": "a4a29aafb912de59392dc2524bb4d19a94fa59c0739779777bf59deece29924e",
+        "docs/requirements/functional/FR-003-file-metadata-extraction.md": "29fa8d360f766bf738ab35a37e0f62acba7bab00e8d47c6ba96c242aace5dbd6",
+        "docs/requirements/functional/FR-004-file-metadata-cli.md": "2d222721ec38ed42ee2fbf18a4dfa6feaf4c7a48c7e5f1fa1d184412df240d51",
+        "docs/requirements/functional/FR-005-document-schemas.md": "4c1691266b0fa0fd95728fa3e6918f1541ee2748c2c8ad0b09e8c747f25722d2",
+        "docs/requirements/functional/FR-006-document-api.md": "3582cf3576d5bf961fdda67e6b1e74056f3f0e6c6503cb8ae6cfdb44dc9ac37c",
+        "docs/requirements/nonfunctional/NFR-001-runtime-platform.md": "7a504c485f529d58a6686d9f86799eef869c75b033f20806a7021d52f3ff0394",
+        "docs/requirements/nonfunctional/NFR-002-code-quality.md": "1078d453723cfcf364f32e81f2b612b9720148ad31bf43b472ad3be2a8a2f801",
+        "docs/requirements/nonfunctional/NFR-003-testability.md": "0584add985b64910acf5c7ad4df8e61d92205a37caffe8d978d238a0e7ffdb49",
+        "docs/requirements/nonfunctional/NFR-004-input-security.md": "1a233952bec6b5f7533629fc497c7be78cbdc066a50bfe304e416ed266ed6f4e",
+        "docs/requirements/nonfunctional/NFR-005-privacy-packaging.md": "663b9cb6426d78782c13c526980ade311c7fc3478883b0a6a8735616ced0f11a",
+        "docs/requirements/nonfunctional/NFR-006-reliability-errors.md": "cfb0bd0b3c57ced12c31b2ba373e2b3c73dd1d133fc4f1c821cbcecc6d820d84",
+        "docs/requirements/nonfunctional/NFR-007-observability.md": "b03a6eb5c7f1dae12d91da1d4cc4b2d5e270065d7d9b8592ce9d3ddf0b2c7a34",
+        "docs/requirements/nonfunctional/NFR-008-maintainability.md": "c01c6e71c140f70106245cff6e0a572bbcfe54ab16d23df56c5478874e5ee733",
+        "docs/requirements/nonfunctional/NFR-009-packaging-deployment.md": "c77b80d7de94b2a34727b80fc730999d92c3fd8371b78d236290dfd007b1cc1d",
+        "docs/requirements/review-checklist.md": "d08fbf6c414132f0a100ca55940bc36b7a7e61e62d33650907781deb9492b383",
+        "docs/requirements/traceability-matrix.md": "471fe05c55c4880646a1da7ae3d4cdeca5fcc584c5533152490ec8ccf1058742",
+        "docs/requirements/user-stories/US-001-run-console-entry-point.md": "86d180ecb6cecb95008b7529a6dc3dcc403d681a339a3bfe39aad107d84d983f",
+        "docs/requirements/user-stories/US-002-get-service-info.md": "d9e1dece0a8ceeb206ae414b94abd030d927abe83e3d7f5487b54f8de109fa70",
+        "docs/requirements/user-stories/US-003-extract-file-metadata.md": "0fa9b4e1ecfe5a3f3014523f0a33d3523748e5a2afc6ef1098c8d7a203255b63",
+        "docs/requirements/user-stories/US-004-screen-supported-file-types.md": "2137dcd04bf1021fec5a29a1161f8b69a88e69c3da34e6ae0a616e2bd24eb5ed",
+        "docs/requirements/user-stories/US-005-file-metadata-cli-json.md": "26489b793d163dddca6d1bfb7b79532c40188280b83710b622fc69493124b9bf",
+        "docs/requirements/user-stories/US-006-validated-document-schemas.md": "6de4626b229e8d090b06bbbac7cb6fd0a3bbe991bbe05a633383eac514812c6b",
+        "docs/requirements/user-stories/US-007-backend-calls-document-api.md": "d6f706d5469816d6c4e3a721a48613033b879b3edbcfedc0e8b7826ef9295593",
+        "docs/requirements/user-stories/US-008-operate-and-deploy-service.md": "ad51b4622bbb3db46b12d606c1c8ac2ac3cbad53324d37a7cd6ad318b8710a1f",
+        "docs/requirements/user-stories/US-009-quality-gate-tests-lint-types.md": "f44c044a07bdb167e6c0d2319a7de7462ea58aa7257c3240630dcf5b20bbc5ac",
+        "docs/requirements/user-stories/US-010-untrusted-input-validation.md": "81216f6ffa3a038a5a6d72ce3a312bd1c2df052c6b3a99f48bb21ecf94869edb",
+        "docs/requirements/user-stories/US-011-no-personal-data-in-artifacts.md": "b6e47db12057f3f4461e6b87fe20290d8344d1e69fb6bf09aa9c9a27cbf06f36",
+        "docs/requirements/user-stories/US-012-single-source-version.md": "a7c92de54db4c777bc935417006c71bd818d9b94b420fe3b22817667ff754c22"
+      }
+    },
+    "G2": {
+      "gate": "G2",
+      "approved_by": "Your Name",
+      "approved_at": "2026-12-25T15:56:14.434906+00:00",
+      "note": "",
+      "evidence": [],
+      "files": {
+        "docs/design/adrs/ADR-001-src-layout-uv-uv-build.md": "0926659216c88c4f74f03d06015a77166c12d4abe3df229549ab6474dad5e0ca",
+        "docs/design/adrs/ADR-002-stdlib-first-pure-functions-separate-cli.md": "aa4048d06ed732751f8e41b4c6f61450c6b06860bf6b7ab5f58cd1a7cdf89118",
+        "docs/design/adrs/ADR-003-utc-iso-8601-timestamps.md": "8a2d245b3807dd00992c8100da59d4ece82f19811a69b6c23392f8c7728337bd",
+        "docs/design/adrs/ADR-004-fastapi-pydantic-behind-aspnet-core.md": "c8edaa139d0757d46a8848731e4e10d197050ee21a8bdab7317b11feaaa39c0d",
+        "docs/design/adrs/ADR-005-extension-based-supported-type-check.md": "875391a4f98e8064d0172548d23403f160ffef96e13a0f2184ab523b53332fb5",
+        "docs/design/adrs/ADR-006-fastapi-app-factory-api-v1-health.md": "78c80bd36a67991644c9441b5178a01cca0f625637fd02f35f73b99d065dede3",
+        "docs/design/adrs/ADR-007-pydantic-single-contract-source.md": "cf8fcce9a86b920f4eec6e508a5b5a31e769831fed4ec676bad6c1ec2f9aefa8",
+        "docs/design/adrs/ADR-008-error-envelope-codes-correlation-id.md": "0c00169ff75029902bc2509df590a4543091a5bf5af354b7f96958f4f5c89262",
+        "docs/design/adrs/ADR-009-content-based-validation-size-limits.md": "151c693c8395ef82c739ed3dc363a3cf58fa13938ec2e78efce4783af910e11e",
+        "docs/design/adrs/ADR-010-temporary-upload-handling.md": "f3876c1cca7a452261b91c07fa447a9a49133724c12f6aaccae3aa8be1908d33",
+        "docs/design/adrs/ADR-011-single-source-version-importlib-metadata.md": "d399ec68846fd9e7b0500688d55b3edc20d88b23b20f7825ded173647d954fa5",
+        "docs/design/adrs/ADR-012-structured-logging-no-document-content.md": "824b89f4a2ed90bf43bad3280c94a1a8b443bea651aad34573f528c51abb9b91",
+        "docs/design/adrs/ADR-013-personal-files-out-of-package.md": "49f1758607883b50cd34749c9a4af505a6ef030a3e7f9232ced93a917ebc9430",
+        "docs/design/adrs/ADR-014-tooling-config-and-ci.md": "0d7ffa76dd3db9ad15edd299420967a9b845e50e0f13beda1bd1d8663416b59f",
+        "docs/design/adrs/ADR-015-container-and-env-config.md": "cb99bea8674d4830612c32552f4436c47a0126e6156f9f7d3d5d748d4d5edce3",
+        "docs/design/adrs/README.md": "1344e668ae566236e56e56ae104bc34b23b951f4d1237ca2611b14e38db6de97",
+        "docs/design/architecture-overview.md": "0aa0cea2655094a23c0f0ecd7e099babe19c38352adc23dbfaf7a767cc183734",
+        "docs/design/data-flow.md": "f8fc56c17051ce03c815a92c15da169041f20baf3e788119edd393f7973c9544",
+        "docs/design/design-revision-2026-12-20.md": "a7de912c3ec1d58cb923b7b76d13051a2ba3a2e41fa84e067c42cad3618a6f7e"
+      }
+    },
+    "G3": {
+      "gate": "G3",
+      "approved_by": "Your Name",
+      "approved_at": "2026-12-25T15:56:19.744220+00:00",
+      "note": "",
+      "evidence": [],
+      "files": {
+        "docs/design/component-specs/CS-001-console-entry-point.md": "a7e540ea284417616c00161f51cfd46af45b4349e7bc4caa4817f979ee28c2ff",
+        "docs/design/component-specs/CS-002-service-info-and-version.md": "718ca788a0a326b375b11fe039332f653b08b31753125b8b91a2fbcbf14e4cd5",
+        "docs/design/component-specs/CS-003-file-metadata-core.md": "7049b4dadc91c001f26d1c1fc714e95b5e67d27fd444fd1e2447d7b088343d38",
+        "docs/design/component-specs/CS-004-file-metadata-cli.md": "325e0a14f712f63b3132761beae6d74ddefa70a0cf00bf673d84e11556207fc6",
+        "docs/design/component-specs/CS-005-pydantic-schemas.md": "9c138fcaf8a99d85405fb668f4ff643dec80b9d4671b1ecbec8a304317fabe0e",
+        "docs/design/component-specs/CS-006-api-app-routes-health.md": "ac8287335063969e96068b2da286515c6541532a64a527a3e5c0dfb2720ce42b",
+        "docs/design/component-specs/CS-007-problem-details-and-correlation.md": "9f2e9a926f0d90d9b12f7d98dad8012224aba8613ba65b04a99ce52d2c7bb4ec",
+        "docs/design/component-specs/CS-008-config-settings.md": "c8d8b9771f318e24058988435d9c3f57cb5904db9ab8c7e62622f3da48a34f5c",
+        "docs/design/component-specs/CS-009-structured-logging.md": "d965afadd09d056d3bbbba2d7e41c0ad53f446e87f48321c38478174682d5558",
+        "docs/design/component-specs/CS-010-upload-handling-validation.md": "d3d235c3236afb95da65749100e8ffa4110517dffc6d69519782a49efc017896",
+        "docs/design/component-specs/CS-011-packaging-tooling-ci.md": "fbeda59eff962fd3e4403bc93cec0154d291c1e0fb1fd2e6c76091ed91578451",
+        "docs/design/dependency-interfaces/DI-001-fastapi.md": "4e4f3f24445cc962059506136df3f25ded1d507a58b5141e87bc89ffea5ff732",
+        "docs/design/dependency-interfaces/DI-002-pydantic.md": "0c95f50d16726e9dfca3b9b26ebd022e0914ab2ac2856a3277fc0385e60047e0",
+        "docs/design/dependency-interfaces/DI-003-uvicorn.md": "89fd676fbdf2211ad4ae684f7f017b2f6a89d531430e52eabe8dee5c676a49af",
+        "docs/design/dependency-interfaces/DI-004-python-multipart.md": "a24abbb17e1ffbbcbd01ac30f76289766a1d731aebcef0ea92bb197c1cb6099c",
+        "docs/design/dependency-interfaces/DI-005-stdlib-file-io.md": "9ccf01551b0f712f22985434df76ef27d92b89abbbe1638638eb469856d5c305",
+        "docs/design/dependency-interfaces/DI-006-aspnet-openapi-contract.md": "5d96771f7d64fd2f84d4ce866a7a74a9c7877402b1e42879a4b5438b0e1c80a7",
+        "docs/design/design-traceability.md": "9f8f85a1fb847bdc79fbd8d9fc773e7e3aacac8e6cde563901cded48478ef067"
+      }
+    },
+    "G4": {
+      "gate": "G4",
+      "approved_by": "Mansoureh",
+      "approved_at": "2026-12-25T17:01:53.346528+00:00",
+      "note": "",
+      "evidence": [],
+      "files": {
+        "README.md": "a3a64df3395dafb7e55609070573d3a29b1f20342dfa5ed69a91cad2710120f2",
+        "pyproject.toml": "42f23803fccfca912efc4c3c49185b2bbd0df2356bdaa09e2c5af8a94473713c",
+        "src/document_intelligence_ai/__init__.py": "1d9ba49d1912c2f8eff139e5cd9425bf1f63d827628b364d483be14e2b2a3c07",
+        "src/document_intelligence_ai/api/__init__.py": "346204bed1e5496d26a79f72a913ab80eb49fcce4830f927b9530c7559fe0b1c",
+        "src/document_intelligence_ai/api/app.py": "2848c2ddb90d23c1805460ab97de7807b87121a62498490ed3e8cb0c888544c1",
+        "src/document_intelligence_ai/api/errors.py": "9d98787810eff6627d5706ca5305cdba1db5de93008a90f61ca7c114b826ca9f",
+        "src/document_intelligence_ai/api/health.py": "ca7aa351916ce5902f5639a36225c165a4e204c4b6b2b4425a93f20cf7e7025a",
+        "src/document_intelligence_ai/api/middleware.py": "60db33902910f5db92aee74e9378b92383ae430e6da8534243eeb4d60b988497",
+        "src/document_intelligence_ai/api/routes.py": "076d91e30a3c23c0a5fd6d2d7fbb669b832f81643bd3da43bee50a1116b1bd57",
+        "src/document_intelligence_ai/api/uploads.py": "a44a29dbec4fed878c257bb70adc4878fb1821034f12e90114ffdbb028fed4c4",
+        "src/document_intelligence_ai/config.py": "1679d80eb3d41f6ea8b48f365d4c15bad7c57552c9a9efc79aace94aac9ab4eb",
+        "src/document_intelligence_ai/errors.py": "63fa65f433b4eafaeb65c545daf0b42bfd939fc75a188edadd6a1c3dad92c3fb",
+        "src/document_intelligence_ai/file_metadata.py": "1852576ab4a8cc9f2329020ca5ac8b6f1ebdcc0a72f2a290882a437bc1664a2d",
+        "src/document_intelligence_ai/logging_config.py": "ed04a77890da17d49e5de9ba6eedb92b52631561faad3c991e17a681139a8ad4",
+        "src/document_intelligence_ai/main.py": "a513cca66adfceeaed430de352440e1643874c5dd3904f0e0ee5980b09aedf1a",
+        "src/document_intelligence_ai/schemas.py": "373f76e19980fc5b05b8dc105313fb958915d6d26d477ae0a2b33e986875c165",
+        "src/document_intelligence_ai/upload_storage.py": "2a71eabdddd3201f8014ad816444045db813b881e56613e9bd75b9041312430d",
+        "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/conftest.py": "ccecfcccdcade67dea1e1a3c1ccec11bf5b97f97774e512cd641484533a0ae21",
+        "tests/test_api_errors_logging.py": "308da724fe20ec79327d55cb9dbd68e99241b1769b345898635610025db285ec",
+        "tests/test_api_health_openapi.py": "f1cd5fbab3cd597c86f090396890860a866b785ee0b09805360539b104cd4b4f",
+        "tests/test_api_metadata.py": "cc068aaa4a663c4d21f7cd6a0e10c0f768b052bf7880289c124226e8050ff462",
+        "tests/test_contracts.py": "bafd3b28f6b5587f57caa52b99e37a08ab2fb07793d9d91f1947a6d1b1dd97d1",
+        "tests/test_file_metadata.py": "b6fcd54e1584ff1d4a515fbd10575aced7d27bd10bd99ee68df381928d79e467",
+        "tests/test_main_and_init.py": "eb8f5a64b15f6cc85ccb56db33c4a9e60abe35493e1d68dcff8ba2651c4c2808",
+        "tests/test_qa_gaps.py": "aa5eddcab1492368cf0ea42f8e2174995bf9b6e538f6269decf335a3cfcb718b",
+        "tests/test_review_fixes.py": "0a3c9670caedcb64a03a4fd922f29de56e305b58266a9146d1e19f9d2d4c5a15",
+        "tests/test_upload_storage_and_logging.py": "d92dedb3eebb5136fcde45d6f2df3189c095277c26075310467f3755f9636f9b",
+        "uv.lock": "d027d91c5eaa30007de96b332c65b9c7d8719439dc6d3519c64d2b3c1a9df276"
+      }
+    },
+    "G5": {
+      "gate": "G5",
+      "approved_by": "Mansoureh",
+      "approved_at": "2026-12-25T17:02:17.329839+00:00",
+      "note": "",
+      "evidence": [],
+      "files": {
+        "docs/engineering/release/0.1.0.md": "a17aa35720b49e21b327fe9a4fa70fdf3a0b781611eaabe3e39ab4e2c64752eb"
+      }
+    }
+  },
+  "history": [
+    {
+      "action": "approve",
+      "gate": "G1",
+      "approved_by": "<your name>",
+      "approved_at": "2026-12-25T15:52:51.924816+00:00",
+      "note": "",
+      "evidence": [],
+      "file_count": 30
+    },
+    {
+      "action": "approve",
+      "gate": "G2",
+      "approved_by": "<your name>",
+      "approved_at": "2026-12-25T15:53:02.139836+00:00",
+      "note": "",
+      "evidence": [],
+      "file_count": 19
+    },
+    {
+      "action": "approve",
+      "gate": "G3",
+      "approved_by": "<your name>",
+      "approved_at": "2026-12-25T15:53:18.685603+00:00",
+      "note": "",
+      "evidence": [],
+      "file_count": 18
+    },
+    {
+      "action": "revoke",
+      "gate": "G3",
+      "by": "Your Name",
+      "at": "2026-12-25T15:55:44.652768+00:00",
+      "note": ""
+    },
+    {
+      "action": "revoke",
+      "gate": "G2",
+      "by": "Your Name",
+      "at": "2026-12-25T15:55:58.322754+00:00",
+      "note": ""
+    },
+    {
+      "action": "approve",
+      "gate": "G1",
+      "approved_by": "Your Name",
+      "approved_at": "2026-12-25T15:56:08.940638+00:00",
+      "note": "",
+      "evidence": [],
+      "file_count": 30
+    },
+    {
+      "action": "approve",
+      "gate": "G2",
+      "approved_by": "Your Name",
+      "approved_at": "2026-12-25T15:56:14.434906+00:00",
+      "note": "",
+      "evidence": [],
+      "file_count": 19
+    },
+    {
+      "action": "approve",
+      "gate": "G3",
+      "approved_by": "Your Name",
+      "approved_at": "2026-12-25T15:56:19.744220+00:00",
+      "note": "",
+      "evidence": [],
+      "file_count": 18
+    },
+    {
+      "action": "approve",
+      "gate": "G4",
+      "approved_by": "Jane Doe",
+      "approved_at": "2026-12-25T16:29:24.578218+00:00",
+      "note": "",
+      "evidence": [],
+      "file_count": 29
+    },
+    {
+      "action": "approve",
+      "gate": "G4",
+      "approved_by": "Mansoureh",
+      "approved_at": "2026-12-25T16:30:32.256069+00:00",
+      "note": "",
+      "evidence": [],
+      "file_count": 29
+    },
+    {
+      "action": "approve",
+      "gate": "G4",
+      "approved_by": "Mansoureh",
+      "approved_at": "2026-12-25T16:30:52.001602+00:00",
+      "note": "",
+      "evidence": [],
+      "file_count": 29
+    },
+    {
+      "action": "approve",
+      "gate": "G4",
+      "approved_by": "Mansoureh",
+      "approved_at": "2026-12-25T17:01:53.346528+00:00",
+      "note": "",
+      "evidence": [],
+      "file_count": 29
+    },
+    {
+      "action": "approve",
+      "gate": "G5",
+      "approved_by": "Mansoureh",
+      "approved_at": "2026-12-25T17:02:17.329839+00:00",
+      "note": "",
+      "evidence": [],
+      "file_count": 1
+    }
+  ]
+}

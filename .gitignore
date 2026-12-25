@@ -15,3 +15,7 @@ wheels/
 
 # Personal documents stored locally
 /src/document_intelligence_ai/docs/*.pdf
+
+# Local-only files and any PDFs inside the package (CS-011)
+local/
+src/**/*.pdf
