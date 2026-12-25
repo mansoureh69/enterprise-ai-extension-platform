@@ -1,0 +1,81 @@
+sdlc:
+  project: "document-intelligence-ai"
+  version: "0.1.0"
+  mode: "existing" # greenfield | existing
+  methodology: "agentic-sdlc"
+  model_profile: "balanced" # quality | balanced | economy
+  phases:
+    prepare:
+      status: "completed"
+      evidence: "claude-md-gate VERDICT: PASS 2026-12-19 (CLAUDE.md)"
+      agents:
+        explorer: { status: "completed" }
+        claude_md: { status: "completed" }
+    define:
+      status: "completed"
+      evidence: "requirement-reviewer VERDICT: PASS 2026-12-19; user sign-off 2026-12-20"
+      agents:
+        source_analyst: { status: "completed" }
+        test_analyst: { status: "completed" }
+        nfr_analyst: { status: "completed" }
+        fr_author: { status: "completed" }
+        nfr_author: { status: "completed" }
+        us_author: { status: "completed" }
+        requirement_reviewer: { status: "completed" }
+    design:
+      status: "pending"
+      agents:
+        architecture_explorer: { status: "completed" }
+        decisions_explorer: { status: "completed" }
+        architecture_author: { status: "completed" }
+        component_spec_author: { status: "completed" }
+        adr_traceability_author: { status: "completed" }
+        design_reviewer: { status: "completed" }
+    develop:
+      status: "pending"
+      agents:
+        architect_planner: { status: "pending" }
+        code_author: { status: "pending" }
+        test_author: { status: "pending" }
+        implementer: { status: "pending" }
+        architect_clarifier: { status: "pending" }
+        code_reviewer: { status: "pending" }
+        reqs_sync: { status: "pending" }
+      plans: []
+    verify:
+      status: "pending"
+      agents:
+        coverage_analyst: { status: "pending" }
+        independent_code_reviewer: { status: "pending" }
+        static_dynamic_analyzer: { status: "pending" }
+        regression_tester: { status: "pending" }
+        validation_reviewer: { status: "pending" }
+    release:
+      status: "pending"
+      agents:
+        release_planner: { status: "pending" }
+        release_author: { status: "pending" }
+        release_reviewer: { status: "pending" }
+    operate:
+      status: "pending"
+      agents:
+        issue_triager: { status: "pending" }
+        dependency_monitor: { status: "pending" }
+        telemetry_monitor: { status: "pending" }
+        incident_responder: { status: "pending" }
+        feedback_loop: { status: "pending" }
+  requirement_counts:
+    functional: 6
+    nonfunctional: 9
+    user_stories: 12
+  runtime:
+    gate_log:
+      - "2026-12-19 prepare claude-md-gate PASS -- CLAUDE.md has build/test commands + architecture overview"
+      - "2026-12-19 define requirement-reviewer FAIL -- checks 1,5,6: index docs missing, FR implements empty, FR-003 size ValueError unspecified"
+      - "2026-12-19 define requirement-reviewer PASS -- attempt 2: all 7 checks pass"
+      - "2026-12-20 design design-reviewer FAIL -- checks 7,8: constrained_by_adrs omissions CS-003/DI-004/DI-005, traceability row mismatches"
+      - "2026-12-20 design design-reviewer PASS -- attempt 2: all 9 checks pass"
+      - "2026-12-20 design design-reviewer FAIL -- post-revision: unresolved-assumption list incomplete (FR-006.3, NFR-004 x2, NFR-001); logging_config.py missing from overview"
+      - "2026-12-20 design design-reviewer FAIL -- attempt 2 post-revision: 3 more unlisted requirement conflicts (FR-005.1/FR-003.1 response shape, NFR-007 log fields, NFR-003/009 deferred CI)"
+      - "2026-12-20 design design-reviewer FAIL -- attempt 3 post-revision: D1 data-flow B.3/B.4/B.7 vs extract_metadata; D2 core imports schemas layer rule; D3 api/app.py composition-root exception"
+      - "2026-12-21 design design-reviewer PASS -- post-revision attempt 4 (after human guidance + loop-reset); 4 non-blocking warnings"

@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Claude Code team: local state and personal settings
+.claude/state/
+.claude/settings.local.json
+
+# Personal documents stored locally
+/src/document_intelligence_ai/docs/*.pdf
